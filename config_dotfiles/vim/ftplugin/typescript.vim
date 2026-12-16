@@ -1,3 +1,3 @@
 " compiler typescript
-" compiler tsc
+compiler tsc
 setlocal shiftwidth=2

@@ -2,7 +2,8 @@ if status is-interactive
 # Commands to run in interactive sessions can go here
 end
 set -gx ZIG_BUILD_ERROR_STYLE minimal
-set -gx PATH $HOME/.zig $HOME/.jenv/bin $HOME/.cargo/bin/ $HOME/.bun/bin/ $HOME/.rbenv/versions/3.2.2/bin/ $HOME/.local/share/Steam/steamapps/common/Aseprite $PATH
+set -gx CONFLUENT_HOME $HOME/.confluent
+set -gx PATH $HOME/.local/bin $HOME/.zig $HOME/.jenv/bin $HOME/.cargo/bin/ $HOME/.bun/bin/ $HOME/.rbenv/versions/3.2.2/bin/ $HOME/.local/share/Steam/steamapps/common/Aseprite $PATH
 set -U fish_greeting
 
 fish_vi_key_bindings
@@ -31,11 +32,8 @@ bind -M insert ctrl-n down-or-search
 
 abbr -a lock 'swaylock -f -c 000000'
 abbr -a savepk 'pacman -Qttenq > ~/.config/packages.txt'
-abbr -a cp 'cp -v'
 abbr -a ls 'lsd'
 abbr -a ps 'procs'
-abbr -a mv 'mv -v'
-abbr -a hd 'hexdump'
 abbr -a adapter_mode 'sudo usb_modeswitch -K -v 0bda -p 1a2b'
 abbr -a hist 'history | fzf'
 

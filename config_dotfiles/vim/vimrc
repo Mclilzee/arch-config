@@ -63,8 +63,8 @@ nnoremap Q <nop>
 nnoremap ! :!
 nnoremap <C-n> <cmd>silent! cn<cr><cmd>cc<cr>
 nnoremap <C-p> <cmd>silent! cp<cr><cmd>cc<cr>
-nnoremap ]q <cmd>copen 30<CR>
-nnoremap [q <cmd>cclose<CR>
+nnoremap [q <cmd>copen 30<CR>
+nnoremap ]q <cmd>cclose<CR>
 nnoremap <leader>sr <cmd>bro old!<CR>
 nnoremap <leader>sp <cmd>registers<CR>
 nnoremap <leader>sm <cmd>marks<CR>
